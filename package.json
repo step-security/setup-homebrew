@@ -1,10 +1,13 @@
 {
-  "name": "setup-homebrew",
+  "name": "@step-security/setup-homebrew",
+  "private": true,
+  "author": "step-security",
+  "publisher": "step-security",
   "main": "main.ts",
   "dependencies": {
     "@actions/core": "^3.0.1",
     "@actions/exec": "^3.0.0",
-    "axios": "^1.20.0"
+    "axios": "^1.22.0"
   },
   "devDependencies": {
     "@types/node": "^26.6.2",
@@ -13,5 +16,17 @@
   },
   "scripts": {
     "build": "ncc build main.ts -o dist/main && ncc build post.ts -o dist/post"
+  },
+  "homepage": "https://github.com/step-security/setup-homebrew#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/step-security/setup-homebrew.git"
+  },
+  "bugs": {
+    "url": "https://github.com/step-security/setup-homebrew/issues"
+  },
+  "engines": {
+    "node": ">=24",
+    "npm": ">=11"
   }
 }
